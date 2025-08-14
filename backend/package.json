@@ -1,0 +1,29 @@
+{
+  "name": "realtime-audio-streaming-server",
+  "version": "1.0.0",
+  "description": "Real-time microphone streaming server using WebSockets",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo 'No build needed'",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "websocket",
+    "audio",
+    "streaming",
+    "realtime",
+    "microphone",
+    "nodejs",
+    "render"
+  ],
+  "author": "Audio Streaming Team",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.2"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
