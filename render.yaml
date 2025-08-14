@@ -1,8 +1,9 @@
 services:
   - type: web
-    name: realtime-mic-server
+    name: realtime-mic-streaming
     env: node
     plan: free
+    region: oregon
     buildCommand: cd backend && npm install
     startCommand: cd backend && npm start
     healthCheckPath: /health
@@ -12,6 +13,9 @@ services:
       - key: PORT
         fromService:
           type: web
-          name: realtime-mic-server
+          name: realtime-mic-streaming
           property: port
-    autoDeploy: false
+    autoDeploy: true
+    rootDir: .
+    repo: https://github.com/1aheed/realtime-mic-streaming
+    branch: main
